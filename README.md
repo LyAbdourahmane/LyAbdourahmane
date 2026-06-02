@@ -27,24 +27,6 @@ Je conçois des solutions IA complètes :
   <img src="https://skillicons.dev/icons?i=python,git,docker,postgres,tensorflow,pytorch,fastapi" /><br/>
 </p>
 
-### **IA Générative & Agents**
-RAG • LangChain • LLMs • Embeddings • FAISS • OCR • RAGAS • SQL Tooling • Make & N8N
-
-### **Machine Learning**
-Scikit-learn • XGBoost • LightGBM • SHAP • Feature Engineering • Optimisation
-
-### **Deep Learning**
-CNN • ResNet • LSTM • GRU • Semi-supervised learning • TensorFlow • Keras
-
-### **MLOps & Ingénierie**
-MLflow • Docker • GitHub Actions • CI/CD • FastAPI • Tests unitaires • Monitoring
-
-### **Data Engineering**
-ETL • Ingestion API • SQL • Pipelines • Nettoyage OCR
-
-### **NLP**
-TF-IDF • Word2Vec • GloVe • BERT • Classification multi-label • Génération de texte
-
 ---
 
 # 📚 Formations & Certifications
