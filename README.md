@@ -31,11 +31,10 @@ Je conçois des solutions IA complètes :
 
 # 📚 Formations & Certifications
 
+- 📜 Microsoft Certified: Azure AI Apps and Agents Developer Associate 
 - 🎓 **Master of Sciences AI for Business**
 - 🎓 **Expert en Ingénierie et Science des Données** (RNCP Niveau 7 – Bac+5)  
 - 🎓 Licence en Chimie Environnementale  
-- 📜 Machine Learning & Deep Learning  
-- 📜 Méthodologies Agile & Git/GitHub  
 
 ---
 
