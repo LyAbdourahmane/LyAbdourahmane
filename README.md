@@ -1,58 +1,17 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Abdourahamane%20LY&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-</p>
+## Abdourahamane Ly
 
-<!-- Typing Slogan -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36D1DC&center=true&vCenter=true&width=800&lines=Data+Scientist+%7C+Machine+Learning+Engineer;IA+G%C3%A9n%C3%A9rative+%7C+RAG+%7C+LLMs;MLOps+%7C+API+ML+%7C+CI%2FCD;Ouvert+aux+opportunit%C3%A9s+professionnelles" />
-</p>
+AI engineer à Lyon. Je construis des outils IA que des équipes utilisent vraiment : des assistants qui répondent à partir des documents de l'entreprise, des agents qui relisent des contrats, des automatisations qui enlèvent de la saisie. Le plus souvent, tout tourne sur les serveurs de l'entreprise avec des modèles open source, pour que les données ne sortent pas.
 
+Ce que j'ai mis en service récemment (code privé) :
 
-# 👋 Salut, moi c'est Abdourahamane
+- un analyseur de contrats à quatre agents, qui a retrouvé 18 des 20 risques majeurs sur 5 dossiers annotés par une juriste
+- un assistant interne type ChatGPT, hébergé en local, utilisé chaque semaine par 35 personnes
+- un moteur de chiffrage qui compare jusqu'à 7 millions de configurations en moins d'une seconde
 
-🎓 **Data Scientist / Machine Learning Engineer diplômé**  
-🚀 Spécialisé en **IA Générative**, **RAG**, **LLMs**, **MLOps**, **Computer Vision** et **NLP**  
-💼 **Ouvert aux opportunités professionnelles** (CDI, CDD, mission freelance, consulting)  
-📍 Basé en France – disponible en télétravail ou hybride  
+Les dépôts publics viennent surtout de ma formation en data science et machine learning : RAG, prédiction, vision, NLP, segmentation client, mise en production d'API.
 
-Je conçois des solutions IA complètes :  
-**de l’analyse métier → à l’architecture → au modèle → au déploiement → au monitoring.**
+**Outils** : Python, FastAPI, LangChain, LangGraph, LlamaIndex, Qdrant, vLLM, n8n, Docker, scikit-learn, PyTorch.
 
----
+Je vulgarise aussi l'IA en vidéo sur [YouTube](https://www.youtube.com/@LyCodeAI).
 
-# 🔧 Compétences techniques
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,docker,postgres,tensorflow,pytorch,fastapi" /><br/>
-</p>
-
----
-
-# 📚 Formations & Certifications
-
-- 📜 Microsoft Certified: Azure AI Apps and Agents Developer Associate 
-- 🎓 **Master of Sciences AI for Business**
-- 🎓 **Expert en Ingénierie et Science des Données** (RNCP Niveau 7 – Bac+5)  
-- 🎓 Licence en Chimie Environnementale  
-
----
-
-# 🌍 Me contacter
-
-<p align="center">
-  <a href="mailto:lyabdourahamane66@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abdourahamane-ly-ab322a35b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://lyabdourahamane.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=About.me&logoColor=white"/>
-  </a>
-</p>
-
-<!-- Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
-</p>
+Contact : [LinkedIn](https://www.linkedin.com/in/abdourahamane-ly-ab322a35b/)
