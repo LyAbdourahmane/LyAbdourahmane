@@ -6,7 +6,7 @@ Ce que j'ai mis en service récemment (code privé) :
 
 - un analyseur de contrats à quatre agents, qui a retrouvé 18 des 20 risques majeurs sur 5 dossiers annotés par une juriste
 - un assistant interne type ChatGPT, hébergé en local, utilisé chaque semaine par 35 personnes
-- un moteur de chiffrage qui compare jusqu'à 7 millions de configurations en moins d'une seconde
+- un moteur de chiffrage qui compare plus de 6 millions de configurations en moins de deux secondes
 
 Les dépôts publics viennent surtout de ma formation en data science et machine learning : RAG, prédiction, vision, NLP, segmentation client, mise en production d'API.
 
